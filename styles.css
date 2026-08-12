@@ -7,6 +7,7 @@
     --card-bg: #f3f4f6;
     --border-color: #e5e7eb;
     --navbar-bg: rgba(255, 255, 255, 0.9);
+    --input-bg: #ffffff;
 }
 
 /* Variables para Modo Oscuro */
@@ -18,6 +19,7 @@
     --card-bg: #1e293b;
     --border-color: #334155;
     --navbar-bg: rgba(15, 23, 42, 0.9);
+    --input-bg: #0f172a;
 }
 
 * {
@@ -86,6 +88,7 @@ body {
     font-weight: 600;
     border: none;
     cursor: pointer;
+    font-size: 1rem;
 }
 
 .btn-primary:hover {
@@ -130,7 +133,7 @@ body {
     text-align: center;
 }
 
-.services h2, .about h2 {
+.services h2, .about h2, .contact h2 {
     font-size: 2rem;
     margin-bottom: 2.5rem;
 }
@@ -160,6 +163,64 @@ body {
     text-align: center;
     max-width: 800px;
     margin: 0 auto;
+}
+
+/* Contacto / Formulario */
+.contact {
+    padding: 8rem 10% 5rem;
+    text-align: center;
+    min-height: 80vh;
+}
+
+.contact-form {
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+}
+
+.form-submit-btn {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.form-status {
+    text-align: center;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+.form-status.success {
+    color: #10b981;
 }
 
 /* Footer */

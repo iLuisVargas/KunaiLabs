@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Kunai Labs</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Kunai<span>Labs</span></div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-secondary">Modo Oscuro</button>
+    </header>
+
+    <section id="contacto" class="contact">
+      <h2>Hablemos de tu proyecto</h2>
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <!-- NOTA: Sin required intencionalmente para la revisión -->
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo Electrónico</label>
+          <!-- Línea donde el revisor dejará el comentario en Files changed -->
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="tu@email.com"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="5"
+            placeholder="Cuéntanos sobre tu idea..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary form-submit-btn">
+          Enviar Mensaje
+        </button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Kunai Labs. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
